@@ -22,5 +22,24 @@
   "icons": {
     "48": "icons/icon-48.svg",
     "96": "icons/icon-96.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "imdb-stdev@jonas.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["websiteContent"],
+        "websiteContent": {
+          "description": "Reads rating distribution data from IMDb movie pages to calculate standard deviation.",
+          "dataTypes": [
+            "Rating counts from IMDb"
+          ]
+        },
+        "optional": ["technicalAndInteraction"],
+        "technicalAndInteraction": {
+          "description": "Stores calculated standard deviation values for Top 250 chart pages locally in your browser for faster loading."
+        }
+      }
+    }
   }
 }
