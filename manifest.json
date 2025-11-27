@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "name": "IMDb Rating Standard Deviation",
+  "version": "1.0",
+  "description": "Displays the standard deviation of ratings on IMDb movie pages",
+  "permissions": [
+    "storage",
+    "*://*.imdb.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.imdb.com/title/*",
+        "*://*.imdb.com/*/title/*",
+        "*://*.imdb.com/chart/*",
+        "*://*.imdb.com/*/chart/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon-48.svg",
+    "96": "icons/icon-96.svg"
+  }
+}
